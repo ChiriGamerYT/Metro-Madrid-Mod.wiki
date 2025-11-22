@@ -1,15 +1,3 @@
----
-
-## 8️⃣ FAQ & Troubleshooting
-
-Página: **FAQ & Troubleshooting**
-
-```markdown
-# FAQ & Troubleshooting
-
-Common issues and their solutions.
-
----
 
 ## ❓ The web panel says "No world loaded"
 
